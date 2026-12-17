@@ -28,11 +28,11 @@ export default function Home() {
           <Hero/>
         </section>
         
-        {/* Skills Section */}
-        <Skills/>
-        
         {/* Projects Section */}
         <Projects/>
+
+        {/* Skills Section */}
+        <Skills/>
         
         {/* Activities Section */}
         <Activity/>

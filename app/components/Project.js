@@ -1,6 +1,26 @@
-const tools = [
+const projects = [
   {
     number: "01",
+    name: "Deluxe Nail Bar",
+    category: "Small business website",
+    description:
+      "A website for a local nail salon, presenting its services and helping customers find information and booking options.",
+    highlights: ["Business website", "Customer experience", "Website maintenance"],
+    href: "https://deluxenailbar.ca/",
+    action: "Visit Deluxe Nail Bar"
+  },
+  {
+    number: "02",
+    name: "Alberta Class 7 Driving Practice",
+    category: "Android learning app",
+    description:
+      "A mobile app that helps learners study and practice for Alberta's Class 7 driving knowledge test.",
+    highlights: ["Android app", "Alberta Class 7", "Driver education"],
+    href: "https://play.google.com/store/apps/details?id=com.codewithnguyen.todoalbertadriving",
+    action: "View on Google Play"
+  },
+  {
+    number: "03",
     name: "IELTS Listening Dictation",
     category: "English practice",
     description:
@@ -8,16 +28,6 @@ const tools = [
     highlights: ["Listening practice", "Dictation", "English learning"],
     href: "https://ieltsgeneraldictation.vercel.app/",
     action: "Try IELTS practice"
-  },
-  {
-    number: "02",
-    name: "Alberta Class 7 Driving Test",
-    category: "Driver education",
-    description:
-      "A practice app that helps people prepare for Alberta's Class 7 learner knowledge test with accessible test-preparation resources.",
-    highlights: ["Alberta Class 7", "Test preparation", "Learning tool"],
-    href: "https://test-alberta-class7.vercel.app/",
-    action: "Practice for the test"
   }
 ];
 
@@ -68,75 +78,19 @@ const supportCases = [
 
 const Projects = () => (
   <>
-    <section id="projects" className="scroll-mt-24 border-y border-slate-800/80 bg-slate-900/35">
-      <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
-        <div className="mb-12 max-w-3xl">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-emerald-400">
-            Learning tools I built
-          </p>
-          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
-            Technology that helps people <span className="text-slate-400">practice and learn.</span>
-          </h2>
-          <p className="mt-5 text-base leading-7 text-slate-400">
-            Alongside my IT support focus, I build and maintain practical web tools for people learning English and preparing for Alberta&apos;s learner driving test.
-          </p>
-        </div>
-
-        <div className="grid gap-5 lg:grid-cols-2">
-          {tools.map((tool) => (
-            <article
-              key={tool.number}
-              className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-950/75 transition duration-300 hover:-translate-y-1 hover:border-emerald-400/40 hover:shadow-xl hover:shadow-black/20"
-            >
-              <div className="relative flex min-h-44 items-end overflow-hidden bg-gradient-to-br from-emerald-950 via-slate-900 to-slate-950 p-6 sm:min-h-52">
-                <div className="pointer-events-none absolute -right-8 -top-16 h-56 w-56 rounded-full border border-emerald-400/10" />
-                <div className="pointer-events-none absolute -right-1 -top-9 h-40 w-40 rounded-full border border-emerald-400/10" />
-                <span className="absolute left-6 top-6 rounded-full border border-emerald-300/25 bg-slate-950/70 px-3 py-1 text-xs font-medium text-emerald-200">
-                  {tool.category}
-                </span>
-                <div className="relative">
-                  <span className="font-mono text-sm text-emerald-300/70">{tool.number}</span>
-                  <p className="mt-2 text-3xl font-bold tracking-tight text-white">{tool.name}</p>
-                </div>
-              </div>
-
-              <div className="flex flex-1 flex-col p-6">
-                <p className="flex-1 text-sm leading-6 text-slate-400">{tool.description}</p>
-                <div className="mt-5 flex flex-wrap gap-2">
-                  {tool.highlights.map((highlight) => (
-                    <span key={highlight} className="rounded-md border border-slate-800 bg-slate-900 px-2.5 py-1 text-xs text-slate-300">
-                      {highlight}
-                    </span>
-                  ))}
-                </div>
-                <a
-                  href={tool.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-6 inline-flex items-center gap-2 self-start text-sm font-semibold text-emerald-300 transition hover:text-emerald-200"
-                >
-                  {tool.action} <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-            </article>
-          ))}
-        </div>
-      </div>
-    </section>
-
-    <section id="cases" className="scroll-mt-24">
+    <section id="cases" className="scroll-mt-24 border-y border-slate-800/80 bg-slate-900/35">
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <div className="mb-12 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <div className="max-w-3xl">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-emerald-400">
-              Troubleshooting portfolio
-            </p>
-            <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
-              Sample support <span className="text-slate-400">tickets.</span>
-            </h2>
-            <p className="mt-5 text-base leading-7 text-slate-400">
-              Practice scenarios showing how I would gather details, test likely causes, verify outcomes, and write useful ticket notes. These are examples, not real customer tickets.
-            </p>
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-emerald-400">
+            IT support portfolio
+          </p>
+          <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+            Sample support <span className="text-slate-400">tickets.</span>
+          </h2>
+          <p className="mt-5 text-base leading-7 text-slate-400">
+            Practice scenarios showing how I would gather details, test likely causes, verify outcomes, and write useful ticket notes. These are examples, not real customer tickets.
+          </p>
           </div>
           <a
             href="https://github.com/hinntam"
@@ -150,7 +104,10 @@ const Projects = () => (
 
         <div className="grid gap-5 lg:grid-cols-3">
           {supportCases.map((supportCase) => (
-            <article key={supportCase.number} className="flex h-full flex-col rounded-2xl border border-slate-800 bg-slate-900/55 p-6">
+            <article
+              key={supportCase.number}
+              className="flex h-full flex-col rounded-2xl border border-slate-800 bg-slate-950/75 p-6 transition duration-300 hover:-translate-y-1 hover:border-emerald-400/40 hover:shadow-xl hover:shadow-black/20"
+            >
               <div className="flex items-center justify-between gap-3">
                 <span className="font-mono text-xs font-semibold tracking-wide text-emerald-300">{supportCase.number}</span>
                 <span className="rounded-full border border-slate-700 px-3 py-1 text-xs text-slate-300">{supportCase.category}</span>
@@ -170,6 +127,61 @@ const Projects = () => (
                 <span className="font-semibold text-white">Resolution &amp; notes: </span>
                 {supportCase.closeout}
               </p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" className="scroll-mt-24">
+      <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
+        <div className="mb-12 max-w-3xl">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.22em] text-emerald-400">
+              Personal projects
+            </p>
+            <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
+              Useful tools for <span className="text-slate-400">everyday learning and business.</span>
+            </h2>
+            <p className="mt-5 text-base leading-7 text-slate-400">
+              A few projects I have built and maintained, from a local business website to mobile and web learning apps.
+            </p>
+          </div>
+
+        <div className="grid gap-5 lg:grid-cols-3">
+          {projects.map((project) => (
+            <article
+              key={project.number}
+              className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-950/75 transition duration-300 hover:-translate-y-1 hover:border-emerald-400/40 hover:shadow-xl hover:shadow-black/20"
+            >
+              <div className="relative flex min-h-44 items-end overflow-hidden bg-gradient-to-br from-emerald-950 via-slate-900 to-slate-950 p-6 sm:min-h-52">
+                <div className="pointer-events-none absolute -right-8 -top-16 h-56 w-56 rounded-full border border-emerald-400/10" />
+                <div className="pointer-events-none absolute -right-1 -top-9 h-40 w-40 rounded-full border border-emerald-400/10" />
+                <span className="absolute left-6 top-6 rounded-full border border-emerald-300/25 bg-slate-950/70 px-3 py-1 text-xs font-medium text-emerald-200">
+                  {project.category}
+                </span>
+                <div className="relative">
+                  <span className="font-mono text-sm text-emerald-300/70">{project.number}</span>
+                  <p className="mt-2 text-3xl font-bold tracking-tight text-white">{project.name}</p>
+                </div>
+              </div>
+              <div className="flex flex-1 flex-col p-6">
+                <p className="flex-1 text-sm leading-6 text-slate-400">{project.description}</p>
+                <div className="mt-5 flex flex-wrap gap-2">
+                  {project.highlights.map((highlight) => (
+                    <span key={highlight} className="rounded-md border border-slate-800 bg-slate-900 px-2.5 py-1 text-xs text-slate-300">
+                      {highlight}
+                    </span>
+                  ))}
+                </div>
+                <a
+                  href={project.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 inline-flex items-center gap-2 self-start text-sm font-semibold text-emerald-300 transition hover:text-emerald-200"
+                >
+                  {project.action} <span aria-hidden="true">↗</span>
+                </a>
+              </div>
             </article>
           ))}
         </div>

@@ -25,9 +25,10 @@ const Contact = () => (
 
         <div className="flex flex-col gap-3 border-t border-slate-800 px-7 py-5 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between sm:px-10">
           <p>Calgary, Alberta · Open to IT support opportunities</p>
-          <div className="flex gap-5">
+          <div className="flex flex-wrap gap-x-5 gap-y-2">
             <a href="tel:+18252880437" className="transition hover:text-emerald-300">(825) 288-0437</a>
             <a href="https://www.linkedin.com/in/hijohnnguyen/" target="_blank" rel="noopener noreferrer" className="transition hover:text-emerald-300">LinkedIn ↗</a>
+            <a href="https://www.facebook.com/john.nguyen.423776" target="_blank" rel="noopener noreferrer" className="transition hover:text-emerald-300">Facebook ↗</a>
             <a href="https://github.com/hinntam" target="_blank" rel="noopener noreferrer" className="transition hover:text-emerald-300">GitHub ↗</a>
           </div>
         </div>

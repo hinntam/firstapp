@@ -2,9 +2,9 @@
 import { useState } from "react";
 
 const navigation = [
-  { href: "#skills", label: "IT support skills" },
   { href: "#cases", label: "Support tickets" },
-  { href: "#projects", label: "Learning tools" },
+  { href: "#projects", label: "Personal projects" },
+  { href: "#skills", label: "IT support skills" },
   { href: "#activities", label: "Experience" },
   { href: "#contact", label: "Contact" }
 ];
