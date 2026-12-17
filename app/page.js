@@ -12,8 +12,8 @@ export default function Home() {
     <>
       <Head>
         <title>John Nguyen - IT Support & Help Desk | Calgary</title>
-        <meta name="description" content="Entry-level IT support candidate in Calgary with a SAIT Software Development diploma and hands-on practice in Windows troubleshooting, network diagnostics, help desk ticket documentation, and user support." />
-        <meta name="keywords" content="IT Support, Help Desk, Windows Troubleshooting, Network Diagnostics, Calgary, SAIT Software Development" />
+        <meta name="description" content="Calgary IT support portfolio featuring sample network and hardware troubleshooting tickets, Windows diagnostics, IELTS listening dictation practice, and Alberta Class 7 test preparation." />
+        <meta name="keywords" content="IT Support, Help Desk, Network Troubleshooting, Hardware Support, IELTS Dictation, Alberta Class 7, Calgary" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
       </Head>

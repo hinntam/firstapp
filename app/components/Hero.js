@@ -13,7 +13,7 @@ const Hero = () => (
         </div>
 
         <p className="mb-3 text-sm font-semibold uppercase tracking-[0.24em] text-slate-400">
-          IT support · Troubleshooting · Project delivery
+          IT support · Network &amp; hardware troubleshooting · Project delivery
         </p>
         <h1 className="max-w-3xl text-5xl font-bold tracking-tight text-white sm:text-6xl lg:text-7xl">
           John <span className="text-emerald-400">Nguyen</span>
@@ -22,7 +22,7 @@ const Hero = () => (
           I solve technical problems and make technology easier to use.
         </h2>
         <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-400">
-          SAIT Software Development graduate with deployed projects I build and maintain, a structured approach to Windows and network troubleshooting, and a focus on patient, clear end-user support.
+          SAIT Software Development graduate with deployed projects I build and maintain, a structured approach to Windows, network, and hardware troubleshooting, and a focus on patient, clear end-user support.
         </p>
 
         <div className="mt-9 flex flex-col gap-3 sm:flex-row">
